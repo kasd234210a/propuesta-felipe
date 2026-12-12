@@ -247,12 +247,15 @@ td:first-child{font-weight:700;color:#fff;width:70px}
 .pc ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:7px;font-size:15px}
 .pc li{padding-left:22px;position:relative}.pc li::before{content:"";position:absolute;left:2px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
 .pc li.no{color:#9b9b96}.pc li.no::before{background:#cfcfca}
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr);max-width:760px;margin:22px auto 0}
+.cin{color:#cfcfca;margin:6px 0 0}
+.opt .v s{color:#8a8a85;font-weight:500;margin-right:6px}
+.dsc{display:inline-block;font-style:normal;font-size:12px;font-weight:700;background:var(--acc);color:#fff;border-radius:999px;padding:2px 8px;margin-left:4px;white-space:nowrap}
 .cbox{background:var(--dk);color:#fff;border-radius:28px;padding:24px}
 .cbox h3{font-size:30px}
 .opt{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #33332f}
 .opt label{display:flex;gap:10px;align-items:center;cursor:pointer}
-.opt input{width:22px;height:22px;accent-color:var(--acc)}
+.opt input{width:22px;height:22px;flex:none;accent-color:var(--acc)}
 .opt span.v{font-weight:700;white-space:nowrap}
 .tot{font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-size:52px;color:var(--acc);line-height:1}
 .sv2{color:var(--lime);font-weight:700;margin-top:6px}
@@ -527,7 +530,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <span class="k">Plus · Tienda online - Sitio web de marca</span>
   <h2 class="t">Un plus que posiciona la marca y vende todos los días</h2>
   <p class="lead">No es una fase obligatoria: es la vitrina que trabaja mientras las redes atraen. Posiciona la marca en Google y permite comprar desde cualquier ciudad. Preparamos una vista previa con un nombre temporal y la idea de la nube azul. La tienda real lleva su marca, todos sus productos cargados y el botón de WhatsApp en cada página.</p>
-  <ul><li>Catálogo con filtros por categoría</li><li>Ficha de producto con medidas, colores y cotización</li><li>Tiendas, fábrica y envíos a toda Colombia</li><li>Inversión: $800.000 a $1.200.000, según el número de productos</li></ul>
+  <ul><li>Catálogo con filtros por categoría</li><li>Ficha de producto con medidas, colores y cotización</li><li>Tiendas, fábrica y envíos a toda Colombia</li><li>Inversión: <s>$800.000 a $1.200.000</s> <b>$480.000 a $720.000</b> con 40 % de descuento, según el número de productos</li></ul>
   <a class="cta" href="demo/">Abrir la vista previa</a>
  </div>
  <a class="browser" href="demo/" style="text-decoration:none;display:block">
@@ -543,7 +546,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
  <div class="pg" id="plans"></div>
  <div class="calc">
   <div class="cbox">
-   <h3>Arme su inversión</h3>
+   <h3>Arme su paquete de marketing</h3>
+   <p class="cin">Elija su plan y sume lo que necesite. Con el branding, el descuento crece según el plan.</p>
    <div class="pick" id="pick" role="radiogroup" aria-label="Plan"></div>
    <div id="opts"></div>
    <div class="brk" id="brk"></div>
@@ -551,12 +555,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
    <div class="tot" id="tot"></div>
    <div class="sv2" id="sv"></div>
    <div class="sm">Valores en pesos colombianos, válidos por 30 días. No incluye impresión, fabricación de avisos, presupuesto de pauta en Meta (recomendado desde $15.000 diarios) ni pago a creadores.</div>
-  </div>
-  <div class="pk">
-   <span style="font-weight:700">Paquete Lanzamiento</span>
-   <h3>Branding + 3 meses con descuento</h3>
-   <p>Si incluye el Branding e identidad corporativa + Logo, los 3 primeros meses quedan con descuento según el plan.</p>
-   <div id="pkl"></div>
   </div>
  </div>
 </div></section>
@@ -608,7 +606,7 @@ const B=[
 const av=b=>b[6]==='lc'?'<span class="ini">LC</span>':`<img src="img/ref_${b[6]}_logo.png" alt="">`;
 $('bench').innerHTML=B.map(c=>`<div class="mcol"><h3 class="sz">${c[0]}</h3><p class="sd">${c[1]}</p>${c[2].map(b=>`<div class="bm"><a class="rf" href="https://www.instagram.com/${b[4]}/"><span class="rh">${av(b)}<span><b>@${b[4]}</b><small>${b[5]} seguidores</small></span><em>Instagram</em></span><img class="g" src="img/ref_${b[6]}.jpg" alt="Publicaciones recientes de ${b[0]} en Instagram" loading="lazy"></a><h4>${b[0]}</h4><span class="wh">${b[1]}</span><p>${b[2]}</p><div class="tk">Para ustedes: ${b[3]}</div></div>`).join('')}</div>`).join('');
 // planes
-const BR=800000,WEB=800000,DS=[.10,.15,.20];
+const BR=800000,WEB=800000,WD=.40,DS=[.25,.40,.50];
 const r1k=n=>Math.round(n/1000)*1000;
 const PL=[
  {n:'Básico',fo:'Mostrar el catálogo',p:1322500,it:[['5 videos al mes',1],['4 a 5 carruseles de fichas técnicas',1],['15 historias de fichas técnicas',1],['Creación de Instagram, Facebook, TikTok y WhatsApp Business',1],['Manejo de pauta: 1 campaña al mes',1],['Informe mensual de resultados',1],['Reunión mensual y feedback',1],['Soporte por WhatsApp',1]]},
@@ -616,24 +614,21 @@ const PL=[
  {n:'Premium',fo:'Marca fuerte y ventas constantes',p:3162500,it:[['10 videos al mes',1],['10 publicaciones',1],['30 historias',1],['Creación de perfiles',1],['Manejo de pauta continua + catálogo de productos en Meta',1],['Coordinación de 1 creador de contenido al mes',1],['Informe completo de resultados',1],['Reunión mensual, feedback y ajuste de estrategia',1],['Soporte prioritario por WhatsApp',1]]}
 ];
 let sel=1;const ex={marca:true,web:false};
-const pack=i=>{const b=PL[i].p*3+BR;return {b,t:r1k(b*(1-DS[i]))}};
+const brP=i=>r1k(BR*(1-DS[i]));
 function plans(){
  $('plans').innerHTML=PL.map((p,i)=>`<button class="pc ${i===sel?'on':''}" data-i="${i}">${p.r?'<span class="rec">Recomendado</span>':''}<h3>${p.n}</h3><span class="fo">${p.fo}</span><div class="pr">${fmt(p.p)} <small>al mes</small></div><ul>${p.it.map(t=>`<li class="${t[1]?'':'no'}">${t[0]}</li>`).join('')}</ul></button>`).join('');
  $('pick').innerHTML=PL.map((p,i)=>`<button role="radio" aria-checked="${i===sel}" class="${i===sel?'on':''}" data-i="${i}"><b>${p.n}</b><span>${fmt(p.p)}/mes</span></button>`).join('');
  $('opts').innerHTML=`<div class="opt"><span>Plan ${PL[sel].n} × 3 meses</span><span class="v">${fmt(PL[sel].p*3)}</span></div>
- <div class="opt"><label><input type="checkbox" id="oM" ${ex.marca?'checked':''}> Branding e identidad corporativa + Logo</label><span class="v">${fmt(BR)}</span></div>
- <div class="opt"><span>Producción Tienda Medellín</span><span class="v">Por definir</span></div>
- <div class="opt"><label><input type="checkbox" id="oW" ${ex.web?'checked':''}> Plus · Tienda online - Sitio web de marca (desde)</label><span class="v">${fmt(WEB)}</span></div>`;
+ <div class="opt"><label><input type="checkbox" id="oM" ${ex.marca?'checked':''}> <span>Branding e identidad corporativa + Logo <em class="dsc">−${DS[sel]*100} % con ${PL[sel].n}</em></span></label><span class="v"><s>${fmt(BR)}</s> ${fmt(brP(sel))}</span></div>
+ <div class="opt"><label><input type="checkbox" id="oW" ${ex.web?'checked':''}> <span>Tienda online - Sitio web de marca (desde) <em class="dsc">−40 %</em></span></label><span class="v"><s>${fmt(WEB)}</s> ${fmt(r1k(WEB*(1-WD)))}</span></div>`;
  $('oM').onchange=e=>{ex.marca=e.target.checked;plans()};$('oW').onchange=e=>{ex.web=e.target.checked;plans()};
  const base=PL[sel].p*3+(ex.marca?BR:0);let t=base,s='',bk='';
- if(ex.marca){const k=pack(sel);t=k.t;s=`Descuento del Paquete Lanzamiento (${DS[sel]*100} %): ahorra ${fmt(k.b-k.t)}`;bk=`<span>Subtotal ${fmt(k.b)}</span><span>− ${DS[sel]*100} %</span>`}
- if(ex.web)t+=WEB;
+ if(ex.marca){t=PL[sel].p*3+brP(sel);s=`Branding con ${DS[sel]*100} % de descuento por elegir ${PL[sel].n}: ahorra ${fmt(BR-brP(sel))}`}
+ if(ex.web){t+=r1k(WEB*(1-WD));s=(s?s+' · ':'')+`Tienda online con 40 % de descuento: ahorra ${fmt(WEB-r1k(WEB*(1-WD)))}`}
  $('brk').innerHTML=bk;$('tot').textContent=fmt(t);$('sv').textContent=s;
- $('pkl').innerHTML=PL.map((p,i)=>{const k=pack(i);return `<button class="pkr ${i===sel?'on':''}" data-i="${i}"><span class="pn">${p.n}<em>−${DS[i]*100} %</em></span><span class="pv"><s>${fmt(k.b)}</s><b>${fmt(k.t)}</b></span></button>`}).join('');
 }
 $('plans').addEventListener('click',e=>{const b=e.target.closest('.pc');if(b){sel=+b.dataset.i;plans()}});
 $('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){sel=+b.dataset.i;plans()}});
-$('pkl').addEventListener('click',e=>{const b=e.target.closest('.pkr');if(b){sel=+b.dataset.i;ex.marca=true;plans()}});
 plans();
 // vistas
 const PROP=['propuesta','mercado','marca','mensajes','contenido','pauta','web','planes','medellin'];
