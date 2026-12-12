@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Touge Lab · Propuesta para mueblería</title>
+<meta name="claude:search" content="Propuesta comercial interactiva de un estudio creativo para una fábrica de muebles: portafolio con proyectos en vivo, análisis de mercado del sector mueblero en Colombia, identidad de marca y kit impreso, ecosistema digital inbound y outbound, planes mensuales con calculadora y enlace a un demo de tienda online. Estilo oscuro con paneles grises y acentos naranja.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141414;--bg2:#1d1d1b;--pan:#dadada;--ink:#f2f2ef;--mut:#a9a9a3;--dk:#1d1d1b;--acc:#d84d1a;--teal:#00474f;--lime:#c5da8d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-style:italic;font-weight:800;line-height:1.02;margin:0}
+a{color:inherit}button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;scroll-margin-top:60px}
+.k{font-family:"Barlow Condensed";font-style:italic;font-weight:700;color:var(--acc);font-size:20px}
+.stripes{background:repeating-linear-gradient(90deg,#141414 0 90px,#181817 90px 180px)}
+h2.t{font-size:clamp(34px,4.6vw,58px);max-width:18em}
+.lead{color:#cfcfca;font-size:18px;max-width:44em;margin-top:12px}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none}
+.cta.g{background:transparent;border:2px solid #3a3a37;margin-left:8px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:10;background:#141414ee;backdrop-filter:blur(8px);border-bottom:1px solid #2a2a28}
+.tn{display:flex;align-items:center;gap:16px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-size:22px;text-decoration:none;flex:none}
+.brand img{height:26px}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;text-decoration:none;color:var(--mut);font-weight:600;font-size:14px;padding:8px 10px;border-radius:999px}
+.links a.on,.links a:hover{color:#fff;background:#2a2a28}
+.links a.pbtn{background:var(--acc);color:#fff}
+.sub{position:sticky;top:58px;z-index:9;background:#1d1d1bf2;border-bottom:1px solid #2a2a28}
+.sub .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
+.sub a{flex:none;text-decoration:none;color:var(--mut);font-weight:600;font-size:14px;padding:8px 12px;border-radius:999px}
+.sub a.on,.sub a:hover{color:#fff;background:#2a2a28}
+#prop section,#pauta{scroll-margin-top:110px}
+
+@media(max-width:600px){.links a:not(.pbtn){display:none}.links .lg{display:none}.brand{font-size:20px}}
+.pick button span,.pkr .pv b{white-space:nowrap}
+/* hero */
+.hero{padding:64px 0 56px}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(52px,8vw,104px)}
+.hero p{font-size:19px;color:#cfcfca;max-width:32em;margin:18px 0 26px}
+.hp{background:var(--pan);color:var(--dk);border-radius:36px;padding:28px}
+.hp h3{font-size:30px}
+.hero .hpi{margin:10px 0 0;color:#3d3d39;font-size:16px}
+.hp ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.hp li{display:flex;gap:12px;align-items:baseline;font-weight:600}
+.hp li b{font-family:"Barlow Condensed";font-style:italic;font-size:26px;color:var(--acc);width:30px;flex:none}
+@media(max-width:860px){.hg{grid-template-columns:1fr}.cta.g{margin:10px 0 0}}
+
+/* nosotros */
+.sv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:34px}
+.sv div{background:var(--bg2);border:1px solid #2c2c2a;border-radius:24px;padding:20px}
+.sv h3{font-size:24px;color:#fff;margin-bottom:6px}
+.sv p{margin:0;color:var(--mut);font-size:15px}
+#nosotros h2.t{font-size:clamp(40px,6vw,76px);max-width:14em}
+#nosotros h2.t em{color:var(--acc);font-style:italic}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.how div{border-top:3px solid var(--acc);padding-top:12px}
+.how b{font-family:"Barlow Condensed";font-style:italic;font-size:26px;display:block;color:#fff}
+.how span{color:var(--mut);font-size:15px}
+@media(max-width:900px){.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.how{grid-template-columns:1fr}}
+
+/* proyectos */
+#proyectos{background:#0f0f0e}
+.case{border-radius:36px;padding:44px;margin-top:28px;display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:40px;align-items:center;overflow:hidden;position:relative}
+.case h3{font-size:clamp(38px,4.4vw,56px)}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:5px 12px;background:#ffffff1f}
+.live::before{content:"";width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px #3ddc8433}
+.case .did{list-style:none;padding:0;margin:16px 0 18px;display:grid;gap:8px}
+.case .did li{padding-left:24px;position:relative;font-weight:500}
+.case .did li::before{content:"";position:absolute;left:0;top:9px;width:12px;height:3px;border-radius:2px;background:currentColor;opacity:.7}
+.case .lk{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;margin:4px 6px 0 0}
+.case p.d{opacity:.85;margin:12px 0 0}
+.stage{position:relative;padding:0 0 34px}
+.bw{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 30px 70px #0009}
+.bw .bb{background:#ececea;display:flex;align-items:center;gap:6px;padding:8px 12px}
+.bw .bb i{width:10px;height:10px;border-radius:50%;background:#cbcbc6}
+.bw .bb span{margin-left:8px;background:#fff;border-radius:6px;font-size:12px;color:#555;padding:2px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bw img{display:block;width:100%;height:auto}
+.ph{position:absolute;width:30%;max-width:190px;border-radius:28px;border:7px solid #0c0c0c;background:#0c0c0c;overflow:hidden;box-shadow:0 30px 60px #000a}
+.ph img{display:block;width:100%;height:auto;border-radius:20px}
+.stage .bw.main{width:88%}
+.stage .bw.sm{position:absolute;width:52%;right:0;bottom:0}
+.stage .ph{right:0;bottom:0;width:24%;max-width:200px}
+/* teletel */
+.c-tt{background:linear-gradient(135deg,#0a1a3c 0%,#11285e 100%);color:#fff}
+.c-tt .live{background:#f6c90e;color:#0a1a3c}.c-tt .live::before{background:#0a1a3c;box-shadow:none}
+.c-tt .lk{background:#f6c90e;color:#0a1a3c}
+/* ff */
+.c-ff{background:radial-gradient(120% 120% at 100% 0%,#0e4d3e 0%,#062a24 55%,#041c18 100%);color:#fff}
+.c-ff .lk{background:#52d6a2;color:#062a24}
+.c-ff h3 span{color:#52d6a2}
+/* jhoval */
+.c-jh{background:radial-gradient(90% 120% at 0% 0%,#2a1460 0%,#09142b 60%);color:#fff;grid-template-columns:1fr}
+.jtop{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px;align-items:start}
+.lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.line{background:#ffffff12;border:1px solid #ffffff1f;border-radius:22px;padding:14px;text-align:center}
+.line img{width:84px;height:84px;display:block;margin:0 auto 8px}
+.line b{display:block;font-family:"Barlow Condensed";font-style:italic;font-size:21px}
+.line span{font-size:13px;opacity:.75}
+.feeds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.feed{background:#000;border-radius:24px;overflow:hidden;border:1px solid #ffffff22}
+.feed .fh{display:flex;align-items:center;gap:10px;padding:10px 12px;font-weight:700;font-size:14px}
+.feed .fh img{width:30px;height:30px}
+.feed .fh small{margin-left:auto;font-weight:600;opacity:.6}
+.feed img.g{display:block;width:100%;height:auto}
+.c-jh .lk.a{background:linear-gradient(90deg,#692EEC,#FA365E,#E8540A);color:#fff}
+.c-jh .lk.b{background:#1ec8b8;color:#06231f}
+.c-jh .lk.c{background:#ffffff1f;color:#fff}
+.stat{display:flex;gap:22px;margin-top:14px;flex-wrap:wrap}
+.stat div b{display:block;font-family:"Barlow Condensed";font-style:italic;font-size:34px;line-height:1}
+.stat div span{font-size:13px;opacity:.75}
+@media(max-width:900px){.stage .bw.sm{display:none}.case{grid-template-columns:1fr;padding:24px}.jtop{grid-template-columns:1fr}.stage{min-height:0}.stage .bw.main{width:100%}.stage .ph{width:34%}.lines{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.feeds{grid-template-columns:1fr}.line img{width:60px;height:60px}.line b{font-size:17px}.line span{display:none}}
+
+/* propuesta intro */
+.pi{padding:60px 0 56px}
+.pi h1{font-size:clamp(48px,7vw,92px);max-width:12em}
+.pi p.in{font-size:19px;color:#cfcfca;max-width:38em;margin-top:16px}
+.pl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:30px}
+.pl a{background:var(--pan);color:var(--dk);border-radius:26px;padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .2s}
+.pl a:hover{transform:translateY(-4px)}
+.pl b{font-family:"Barlow Condensed";font-style:italic;font-size:30px;color:var(--acc);line-height:1}
+.pl h3{font-size:24px}
+.pl span{font-size:14px;color:#4a4a46}
+.pl a.plus{background:var(--acc);color:#fff}.pl a.plus b{color:#fff}.pl a.plus span{color:#ffe7dc}
+.pl a.tbd{background:transparent;color:#fff;border:2px dashed #4a4a46}
+.pl a.tbd span{color:var(--mut)}
+@media(max-width:1000px){.pl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pl{grid-template-columns:1fr}}
+
+/* mercado */
+.mk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.mcol h3.sz{font-size:28px;margin-bottom:4px}
+.mcol p.sd{color:var(--mut);font-size:14px;margin:0 0 12px}
+.bm{background:var(--bg2);border:1px solid #2c2c2a;border-radius:24px;padding:20px;margin-bottom:12px}
+.bm h4{margin:0;font-size:20px;font-weight:700}
+.rf{display:block;background:#000;border-radius:18px;overflow:hidden;margin:-6px -6px 14px;text-decoration:none;border:1px solid #2c2c2a}
+.rh{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.rh img,.rh .ini{width:34px;height:34px;border-radius:50%;flex:none}
+.rh .ini{display:grid;place-items:center;background:#e8673a;color:#fff;font-weight:800;font-size:13px}
+.rh b{display:block;font-size:14px;color:#fff;line-height:1.2}
+.rh small{font-size:12px;color:var(--mut)}
+.rh em{margin-left:auto;font-style:normal;font-size:12px;color:var(--mut)}
+.rf img.g{display:block;width:100%;height:auto}
+.bm .wh{font-size:13px;color:var(--mut);font-weight:600}
+.bm p{color:#cfcfca;margin:8px 0 0;font-size:15px}
+.bm .tk{color:var(--lime);font-weight:600;font-size:14px;margin-top:10px}
+.concl{background:var(--acc);color:#fff;border-radius:30px;padding:26px;margin-top:10px;display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:20px;align-items:center}
+.concl h3{font-size:34px}
+.concl p{margin:0;font-size:17px}
+@media(max-width:900px){.mk,.concl{grid-template-columns:1fr}}
+
+/* marca */
+#marca{background:var(--pan);color:var(--dk)}
+#marca .lead{color:#4a4a46}
+.ideas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.ideas div{background:#fff;border-radius:24px;padding:20px}
+.ideas h3{font-size:26px;margin-bottom:6px}
+.ideas p{margin:0;color:#4a4a46;font-size:15px}
+.sw{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap;align-items:center}
+.sw i{width:44px;height:44px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 6px #0002}
+.sw span{font-size:14px;color:#4a4a46;margin-left:6px}
+.ent{margin-top:44px}
+.ent h3.h{font-size:clamp(30px,3.6vw,44px)}
+.eg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.eg div{background:var(--dk);color:#fff;border-radius:26px;padding:22px}
+.eg h4{margin:0 0 8px;font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-size:25px;color:var(--acc)}
+.eg ul{margin:0;padding-left:18px;color:#deded9;font-size:15px}
+.eg li{margin:4px 0}
+.note{font-size:14px;color:#4a4a46;margin-top:14px}
+@media(max-width:900px){.ideas,.eg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ideas,.eg{grid-template-columns:1fr}}
+
+/* mensajes */
+.bx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:28px}
+.b2{border-radius:30px;padding:28px}
+.b2.c{background:var(--pan);color:var(--dk)}
+.b2.b{background:#0f2f34;color:#fff;border:1px solid #1d4a50}
+.b2 .tg{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.b2.b .tg{color:var(--lime)}
+.b2 h3{font-size:clamp(28px,3vw,38px);margin:6px 0 14px}
+.b2 dl{margin:0;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px 14px}
+.b2 dt{font-weight:700}
+.b2 dd{margin:0;opacity:.88}
+.note2{color:var(--mut);margin-top:16px}
+@media(max-width:860px){.bx{grid-template-columns:1fr}.b2{padding:22px}.b2 dl{grid-template-columns:1fr;gap:2px}.b2 dd{margin-bottom:10px}}
+
+/* ecosistema */
+#contenido{background:var(--bg2)}
+.io{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;margin-top:28px;align-items:stretch}
+.iob{border-radius:28px;padding:24px}
+.iob.in{background:var(--teal)}
+.iob.out{background:var(--acc)}
+.iob .tg{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.iob h3{font-size:34px;margin:4px 0 8px}
+.iob p{margin:0 0 10px}
+.iob ul{margin:0;padding-left:18px}
+.iob li{margin:3px 0}
+.hub{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:10px}
+.hub div{background:var(--pan);color:var(--dk);border-radius:22px;padding:14px 16px;font-weight:700;width:180px}
+.hub div b{display:block;font-family:"Barlow Condensed";font-style:italic;font-size:23px;color:var(--acc);white-space:nowrap}
+.hub .ar{font-size:24px;color:var(--mut);width:auto;background:none;padding:0}
+.pauta{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:20px;background:#141414;border:1px solid #2c2c2a;border-radius:28px;padding:24px;margin-top:16px;align-items:center}
+.pauta h3{font-size:32px}
+.pauta ul{margin:0;padding-left:18px;color:#cfcfca}
+.pil{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.pil span{background:#2a2a28;border-radius:999px;padding:8px 14px;font-weight:600}
+.pil b{color:var(--acc)}
+.sh{font-size:clamp(28px,3.4vw,40px);margin-top:46px}
+.ob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.ob>div{background:#141414;border:1px solid #2c2c2a;border-radius:28px;padding:24px;border-top:4px solid var(--acc)}
+.ob .n{font-family:"Barlow Condensed";font-style:italic;font-weight:800;color:var(--acc);font-size:22px}
+.ob h3{font-size:34px;margin:2px 0 10px}
+.ob p.g{margin:0 0 6px;color:#e6e6e1}
+.ob h4{margin:14px 0 4px;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--lime)}
+.ob ul{margin:0;padding-left:18px;color:#cfcfca;font-size:15px}
+@media(max-width:900px){.ob{grid-template-columns:1fr}}
+.mt{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px}
+.mt button{border:2px solid #3a3a37;background:transparent;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;min-height:44px}
+.mt button.on{background:var(--acc);border-color:var(--acc)}
+.mh h3{font-size:30px}.mh p{color:var(--mut);margin:4px 0 14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #33332f;vertical-align:top}
+th{color:var(--acc);font-family:"Barlow Condensed";font-style:italic;font-size:19px}
+td:first-child{font-weight:700;color:#fff;width:70px}
+@media(max-width:900px){.io{grid-template-columns:1fr}.hub{flex-direction:row;flex-wrap:wrap}.hub .ar{transform:rotate(90deg)}.pauta{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;width:auto}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--acc);font-weight:700}}
+
+/* planes */
+#planes{background:var(--pan);color:var(--dk)}
+#planes .lead{color:#4a4a46}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.pc{background:#fff;color:var(--dk);border-radius:28px;padding:24px;border:3px solid transparent;display:flex;flex-direction:column;cursor:pointer;text-align:left}
+.pc.on{border-color:var(--acc)}
+.pc .rec{align-self:flex-start;background:var(--acc);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.pc h3{font-size:34px}.pc .fo{color:#5d5d58;font-size:14px}
+.pc .pr{font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-size:40px;margin:10px 0 2px}
+.pc .pr small{font-size:16px;color:#5d5d58;font-family:Barlow;font-style:normal;font-weight:600}
+.pc ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:7px;font-size:15px}
+.pc li{padding-left:22px;position:relative}.pc li::before{content:"";position:absolute;left:2px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.pc li.no{color:#9b9b96}.pc li.no::before{background:#cfcfca}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.cbox{background:var(--dk);color:#fff;border-radius:28px;padding:24px}
+.cbox h3{font-size:30px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #33332f}
+.opt label{display:flex;gap:10px;align-items:center;cursor:pointer}
+.opt input{width:22px;height:22px;accent-color:var(--acc)}
+.opt span.v{font-weight:700;white-space:nowrap}
+.tot{font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-size:52px;color:var(--acc);line-height:1}
+.sv2{color:var(--lime);font-weight:700;margin-top:6px}
+.sm{font-size:13px;color:#a9a9a3;margin-top:12px}
+.pk{background:var(--acc);color:#fff;border-radius:28px;padding:24px}
+.pk h3{font-size:34px}.pk .big{font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-size:56px;line-height:1}
+.pkr{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;margin-top:10px;background:#ffffff26;color:#fff;border:2px solid transparent;border-radius:20px;padding:12px 16px;text-align:left}
+.pkr.on{background:#fff;color:var(--dk)}
+.pkr .pn{font-family:"Barlow Condensed";font-style:italic;font-weight:800;font-size:24px}
+.pkr .pn em{font-style:normal;font-family:Barlow;font-size:13px;font-weight:700;margin-left:8px;background:var(--dk);color:#fff;border-radius:999px;padding:2px 8px;vertical-align:4px}
+.pkr .pv{display:flex;flex-direction:column;align-items:flex-end;line-height:1.1}
+.pkr .pv s{font-size:13px;opacity:.7}
+.pkr .pv b{font-family:"Barlow Condensed";font-style:italic;font-size:28px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 6px}
+.pick button{background:#2a2a28;color:#fff;border:2px solid #3a3a37;border-radius:16px;padding:10px;min-height:56px;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.pick button.on{border-color:var(--acc);background:#3a2117}
+.pick b{font-size:16px}.pick span{font-size:13px;color:var(--mut)}
+.brk{display:flex;gap:14px;color:var(--mut);font-size:14px;margin-top:10px}
+.brk span:last-child{color:var(--lime);font-weight:700}
+@media(max-width:900px){.pg,.calc{grid-template-columns:1fr}}
+
+/* web */
+#web .wg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.browser{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px #0008}
+.bar{background:#e9e9e6;display:flex;gap:6px;align-items:center;padding:10px 14px}.bar i{width:11px;height:11px;border-radius:50%;background:#c9c9c4}
+.bar span{margin-left:10px;background:#fff;border-radius:8px;font-size:12px;color:#666;padding:3px 10px}
+.prev{background:linear-gradient(180deg,#eaf2ff,#fff);padding:22px;color:#0d2a6b}
+.prev h4{margin:0;font:900 26px/1.1 system-ui}
+.prev .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.prev .row div{background:#dbe8ff;border-radius:12px;height:70px}
+.wl ul{color:#cfcfca;padding-left:18px}
+@media(max-width:860px){#web .wg{grid-template-columns:1fr}}
+
+/* medellin */
+#medellin .mg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;margin-top:26px}
+.shot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.shot div{background:var(--bg2);border:1px solid #2c2c2a;border-radius:22px;padding:18px}
+.shot h3{font-size:22px}.shot p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.via{background:var(--pan);color:var(--dk);border-radius:28px;padding:24px}
+.via h3{font-size:30px}.via li{margin:6px 0}
+.tbdb{display:inline-block;border:2px dashed #4a4a46;border-radius:999px;padding:6px 14px;font-weight:700;color:#cfcfca;margin-top:14px}
+@media(max-width:860px){#medellin .mg{grid-template-columns:1fr}}
+
+/* siguiente */
+#siguiente{background:var(--acc);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.steps div{background:#ffffff1f;border-radius:24px;padding:20px}
+.steps b{font-family:"Barlow Condensed";font-style:italic;font-size:44px;display:block;line-height:1}
+footer{padding:36px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+@media(max-width:600px){.pick{grid-template-columns:1fr}.pick button{flex-direction:row;justify-content:space-between;align-items:center;min-height:48px}.pkr .pn{display:flex;flex-direction:column;align-items:flex-start;gap:4px;font-size:21px}.pkr .pn em{margin:0;vertical-align:0}.pkr .pv b{font-size:24px}.opt{font-size:15px}.opt label{align-items:flex-start;flex:1}.cbox,.pk{padding:20px}.case{border-radius:26px}}
+</style>
+</head>
+<body>
+
+<nav class="top"><div class="wrap tn">
+ <a class="brand" href="#inicio"><img src="img/touge_mark.png" alt="">Touge.Lab</a>
+ <div class="links" id="links">
+  <a href="#nosotros">Nosotros</a><a href="#proyectos">Proyectos</a><a href="#propuesta" class="pbtn">Ver propuesta<span class="lg">: Felipe Martínez</span></a>
+ </div>
+</div></nav>
+
+<main id="home">
+<header class="hero stripes" id="inicio"><div class="wrap hg">
+ <div>
+  <span class="k">Touge · en el camino</span>
+  <h1>Touge.Lab</h1>
+  <p>El laboratorio creativo de Touge. Acompañamos a cada marca en su camino: la pensamos, la grabamos, la publicamos y la medimos, para que crezca con identidad propia.</p>
+  <a class="cta" href="#nosotros">Quiénes somos</a>
+ </div>
+ <div class="hp">
+  <h3>Lo que hacemos</h3>
+  <p class="hpi">Construimos marcas completas, desde cómo se ven hasta cómo venden. Un solo equipo piensa la estrategia, crea el contenido, lo pauta y lo lleva a una tienda en línea, para que cada peso invertido trabaje en la misma dirección.</p>
+  <ul>
+   <li><b>1</b>Identidad y manual de marca</li>
+   <li><b>2</b>Videos &amp; Reels</li>
+   <li><b>3</b>Redes sociales y ecosistema digital</li>
+   <li><b>4</b>Pauta · Paid media</li>
+   <li><b>5</b>Tienda online · Web</li>
+  </ul>
+ </div>
+</div></header>
+
+<section id="nosotros"><div class="wrap">
+ <span class="k">Nosotros</span>
+ <h2 class="t">No creamos marcas. Creamos <em>razones para elegirlas.</em></h2>
+ <p class="lead">Somos un laboratorio de marketing creativo. Unimos estrategia, diseño, video y pauta en un solo equipo para que su marca se reconozca a primera vista, genere confianza y convierta la atención en ventas. Cada pieza que hacemos tiene un objetivo y cada mes se mide.</p>
+ <div class="how">
+  <div><b>Estrategia primero</b><span>Entendemos el negocio, el cliente y la competencia antes de diseñar.</span></div>
+  <div><b>Todo en un solo equipo</b><span>Marca, contenido, pauta y web hablan el mismo idioma.</span></div>
+  <div><b>Resultados que se ven</b><span>Informes mensuales y ajustes según lo que vende.</span></div>
+ </div>
+ <div style="margin-top:28px"><a class="cta" href="#proyectos">Ver proyectos</a><a class="cta g" href="#propuesta">Ver propuesta</a></div>
+ <div class="sv">
+  <div><h3>Identidad y manual de marca</h3><p>Logo, colores, tipografías y piezas para locales e impresos.</p></div>
+  <div><h3>Videos &amp; Reels</h3><p>Guion, grabación y edición para redes y pauta.</p></div>
+  <div><h3>Redes sociales y ecosistema digital</h3><p>Contenido orgánico, carruseles e historias cada mes.</p></div>
+  <div><h3>Pauta · Paid media</h3><p>Campañas en Meta y Google hacia WhatsApp y tienda.</p></div>
+  <div><h3>Tienda online · Web</h3><p>Catálogo completo, listo para vender en todo el país.</p></div>
+ </div>
+</div></section>
+
+<section id="proyectos"><div class="wrap">
+ <span class="k">Proyectos</span>
+ <h2 class="t">Marcas que hoy están en el aire y funcionan con Touge.Lab</h2>
+ <p class="lead">Nada de maquetas: esto es lo que hoy ve cualquier cliente cuando entra a sus páginas y redes.</p>
+
+ <article class="case c-tt">
+  <div>
+   <span class="live">En vivo · teletel.com.co</span>
+   <h3 style="margin-top:14px">Teletel SAS</h3>
+   <p class="d">Aliado de Vanti Listo que vende tecnología, electrodomésticos, muebles y movilidad eléctrica financiados con la factura del gas.</p>
+   <ul class="did">
+    <li>Tienda en línea en WooCommerce con todo el catálogo</li>
+    <li>Precios actualizados a diario y simulador de cuotas</li>
+    <li>Categoría de muebles: salas, sillas y sofás</li>
+    <li>Pauta de catálogo en Meta y Google hacia la tienda</li>
+   </ul>
+   <a class="lk" href="https://teletel.com.co/">Visitar teletel.com.co →</a>
+  </div>
+  <div class="stage">
+   <div class="bw main"><div class="bb"><i></i><i></i><i></i><span>teletel.com.co</span></div><img src="img/lv_tt_home.jpg" alt="Página de inicio de teletel.com.co"></div>
+   <div class="ph"><img src="img/lv_tt_mob.jpg" alt="teletel.com.co en celular"></div>
+  </div>
+ </article>
+
+ <article class="case c-ff">
+  <div>
+   <span class="live">En vivo · finanzasfacilescol.com</span>
+   <h3 style="margin-top:14px">Finanzas <span>Fáciles</span></h3>
+   <p class="d">Empresa de soluciones financieras y compra de cartera para pensionados y empleados.</p>
+   <ul class="did">
+    <li>Identidad completa y manual de marca</li>
+    <li>Sitio web propio con WhatsApp y formulario de asesoría</li>
+    <li>Embudo de pauta en Meta que filtra clientes que califican</li>
+    <li>Redes sociales y piezas para punto físico</li>
+   </ul>
+   <a class="lk" href="https://finanzasfacilescol.com/">Visitar el sitio →</a>
+  </div>
+  <div class="stage">
+   <div class="bw main"><div class="bb"><i></i><i></i><i></i><span>finanzasfacilescol.com</span></div><img src="img/lv_ff_home.jpg" alt="Página de inicio de Finanzas Fáciles"></div>
+   <div class="ph"><img src="img/lv_ff_mob.jpg" alt="Finanzas Fáciles en celular"></div>
+  </div>
+ </article>
+
+ <article class="case c-jh">
+  <div class="jtop">
+   <div>
+    <span class="live">En vivo · Instagram y TikTok</span>
+    <h3 style="margin-top:14px">Grupo Jhoval Business SAS</h3>
+    <p class="d">Un grupo, dos marcas con personalidad propia. Creamos el sistema de marca del grupo y manejamos cada mes las redes de sus líneas.</p>
+    <ul class="did">
+     <li>Sistema de logos: grupo, BPO y Reset con el mismo ícono</li>
+     <li>Videos con el equipo real, tendencias y dinámicas</li>
+     <li>Historias diarias y carruseles educativos</li>
+    </ul>
+    <a class="lk a" href="https://www.instagram.com/jhoval_bpo/">@jhoval_bpo</a><a class="lk b" href="https://www.instagram.com/jhoval_reset/">@jhoval_reset</a><a class="lk c" href="https://www.tiktok.com/@jhoval_bpo">TikTok →</a>
+    <div class="stat"><div><b>15,2 mil</b><span>me gusta en TikTok · BPO</span></div><div><b>1.250</b><span>seguidores en TikTok · BPO</span></div></div>
+   </div>
+   <div>
+    <div class="lines">
+     <div class="line"><img src="img/lv_grupo_logo.png" alt=""><b>Grupo Jhoval</b><span>Business SAS</span></div>
+     <div class="line"><img src="img/lv_bpo_logo.png" alt=""><b>Jhoval BPO</b><span>Talento y outsourcing</span></div>
+     <div class="line"><img src="img/lv_reset_logo.png" alt=""><b>Jhoval Reset</b><span>Soluciones legales y financieras</span></div>
+    </div>
+    <div class="feeds" style="margin-top:16px">
+     <div class="feed"><div class="fh"><img src="img/lv_bpo_logo.png" alt="">jhoval_bpo<small>Instagram</small></div><img class="g" src="img/lv_bpo_grid.jpg" alt="Publicaciones recientes de Jhoval BPO"></div>
+     <div class="feed"><div class="fh"><img src="img/lv_reset_logo.png" alt="">jhoval_reset<small>Instagram</small></div><img class="g" src="img/lv_reset_grid.jpg" alt="Publicaciones recientes de Jhoval Reset"></div>
+    </div>
+   </div>
+  </div>
+ </article>
+</div></section>
+</main>
+
+<main id="prop" hidden>
+<div class="sub"><div class="wrap" id="sublinks"><a href="#propuesta">Inicio</a><a href="#mercado">Mercado</a><a href="#marca">Su marca</a><a href="#mensajes">Mensajes</a><a href="#contenido">Ecosistema digital</a><a href="#web">Plus: tienda online</a><a href="#planes">Planes</a><a href="#medellin">Medellín</a></div></div>
+
+<section class="pi stripes" id="propuesta"><div class="wrap">
+ <span class="k">Propuesta para Felipe Martínez · diciembre 2026</span>
+ <h1>Una fábrica que vende comodidad</h1>
+ <p class="in">Felipe, su fábrica ya lleva muebles a toda Colombia y abre tienda en Medellín. El siguiente paso es que la gente reconozca la marca antes de entrar a la tienda y que pueda comprarle desde cualquier ciudad. Esto es lo que proponemos para lograrlo en los primeros 3 meses.</p>
+ <div class="pl">
+  <a href="#marca"><b>1</b><h3>Branding e identidad corporativa + Logo</h3><span>Logo, papelería, equipo, fachada, señalización y piezas de tienda.</span></a>
+  <a href="#contenido"><b>2</b><h3>Ecosistema digital</h3><span>Redes desde cero con contenido orgánico (inbound) y pautado (outbound).</span></a>
+  <a href="#pauta"><b>3</b><h3>Pauta</h3><span>Campañas en Meta hacia WhatsApp y la tienda online.</span></a>
+  <a href="#web" class="plus"><b>+</b><h3>Plus · Tienda online - Sitio web de marca</h3><span>Posiciona la marca y vende el catálogo en todo el país.</span></a>
+  <a href="#medellin" class="tbd"><b>4</b><h3>Producción de lanzamiento · Tienda Medellín</h3><span>Por definir según fechas de apertura.</span></a>
+ </div>
+</div></section>
+
+<section id="mercado"><div class="wrap">
+ <span class="k">Mercado</span>
+ <h2 class="t">El sector casi no hace video: ahí está la estrategia</h2>
+ <p class="lead">Revisamos cómo venden hoy las mueblerías en Colombia, de las más grandes a las más pequeñas, y cómo se ven hoy sus redes. Cada una gana por algo distinto. Ustedes son fábrica y tienda al mismo tiempo, así que pueden tomar lo mejor de cada tamaño.</p>
+ <div class="mk" id="bench"></div>
+ <div class="concl"><h3>Lo que tomamos para ustedes</h3><p>Los grandes ganan con tiendas armadas como casas y crédito. Los medianos, con catálogo en línea y combos. Los pequeños, con redes y mostrando a la gente detrás del mueble. Una fábrica con tienda propia puede jugar en los tres frentes: <b>mostrar la fábrica en video, vender el catálogo en línea y convertir el local de Medellín en vitrina.</b></p></div>
+</div></section>
+
+<section id="marca"><div class="wrap">
+ <span class="k">Fase 1 · Branding e identidad corporativa + Logo</span>
+ <h2 class="t">Una marca que se sienta como llegar a casa y descansar</h2>
+ <p class="lead">Estas son las ideas de partida para la marca. En la sesión de marca las aterrizamos juntos y desarrollamos la propuesta final.</p>
+ <div class="ideas">
+  <div><h3>La nube</h3><p>Su idea para el logo: algo liviano, suave y fácil de recordar, que se entiende sin explicar.</p></div>
+  <div><h3>Descanso y comodidad</h3><p>La promesa de la marca. No vendemos muebles: vendemos el momento de sentarse después de un día largo.</p></div>
+  <div><h3>Azul predominante</h3><p>Transmite calma y confianza. Será el color principal en tienda, redes y empaque.</p></div>
+  <div><h3>Colores pastel</h3><p>Acompañan al azul para darle un tono cálido, cercano y de hogar.</p></div>
+ </div>
+ <div class="sw"><i style="background:#3f7be0"></i><i style="background:#8fb6f2"></i><i style="background:#cfe0fb"></i><i style="background:#f6dfe3"></i><i style="background:#fbf1dc"></i><i style="background:#dcefe6"></i><span>Paleta de referencia, no definitiva</span></div>
+
+ <div class="ent">
+  <h3 class="h">Lo que se entrega: todo lo que la marca necesita para salir a la calle</h3>
+  <div class="eg">
+   <div><h4>Identidad base</h4><ul><li>Logo principal, horizontal e ícono</li><li>Paleta de color y tipografías</li><li>Guía básica de uso</li><li>Revisión de nombre, si deciden cambiarlo</li></ul></div>
+   <div><h4>Papelería</h4><ul><li>Tarjetas de presentación</li><li>Hoja membrete y sobre</li><li>Formato de cotización y orden de pedido</li><li>Firma de correo</li></ul></div>
+   <div><h4>Equipo</h4><ul><li>Carnets o gafetes</li><li>Propuesta de uniforme o camiseta</li><li>Credencial para asesores y transportadores</li></ul></div>
+   <div><h4>Tienda y fachada</h4><ul><li>Diseño de fachada y aviso</li><li>Banners y pendones para paredes</li><li>Vinilos para vidrios</li><li>Señalización interior: caja, bodega, horarios</li><li>Fichas de precio para cada mueble</li></ul></div>
+   <div><h4>Fábrica y entregas</h4><ul><li>Etiqueta de producto y sello de garantía</li><li>Stickers para empaque</li><li>Certificado de garantía</li><li>Rotulación del vehículo de entregas</li></ul></div>
+   <div><h4>Punto de venta y redes</h4><ul><li>Volante y catálogo impreso sencillo</li><li>Pendón para ferias y eventos</li><li>Kit de redes: perfiles, portadas y plantillas</li></ul></div>
+  </div>
+  <p class="note">Incluye el diseño listo para imprimir o fabricar. La impresión, los avisos y la fabricación se cotizan aparte con el proveedor.</p>
+ </div>
+</div></section>
+
+<section id="mensajes"><div class="wrap">
+ <span class="k">Estrategia de mensajes</span>
+ <h2 class="t">Un mismo mueble, dos conversaciones: B2C y B2B</h2>
+ <p class="lead">Una fábrica le vende a hogares y a negocios. Si un mensaje les habla a todos, no convence a nadie. Por eso separamos qué decimos, cómo y dónde, según a quién le hablamos.</p>
+ <div class="bx">
+  <div class="b2 c"><span class="tg">B2C · Hogares</span><h3>"Llegue a casa y descanse"</h3>
+   <dl><dt>A quién</dt><dd>Familias, parejas, quien estrena apartamento o renueva su sala.</dd>
+   <dt>Qué le decimos</dt><dd>Comodidad y descanso, precio directo de fábrica, calidad que se ve en el proceso y entrega a toda Colombia.</dd>
+   <dt>Tono</dt><dd>Cálido, cercano, de hogar.</dd>
+   <dt>Dónde</dt><dd>Instagram, TikTok, historias, pauta por ciudad, tienda online y WhatsApp.</dd></dl></div>
+  <div class="b2 b"><span class="tg">B2B · Negocios</span><h3>"Fabricamos para su proyecto"</h3>
+   <dl><dt>A quién</dt><dd>Mueblerías y distribuidores de otras ciudades, constructoras, hoteles, apartamentos turísticos y oficinas.</dd>
+   <dt>Qué le decimos</dt><dd>Capacidad de producción, fabricación a la medida, precios por volumen y cumplimiento en las entregas.</dd>
+   <dt>Tono</dt><dd>Profesional, concreto, con datos.</dd>
+   <dt>Dónde</dt><dd>Facebook, Google, catálogo de WhatsApp Business, portafolio en PDF y página de empresas en la tienda online.</dd></dl></div>
+ </div>
+ <p class="note2">Cada pieza de la parrilla sale marcada para una de las dos audiencias, y la pauta se segmenta por separado para medir cuál vende más.</p>
+</div></section>
+
+<section id="contenido"><div class="wrap">
+ <span class="k">Fase 2 · Ecosistema digital</span>
+ <h2 class="t">Redes desde cero: que lo encuentren y salir a buscarlo</h2>
+ <p class="lead">Creamos Instagram, Facebook, TikTok y WhatsApp Business y los ponemos a trabajar con dos tipos de contenido que se complementan.</p>
+ <div class="io">
+  <div class="iob in"><span class="tg">Inbound · orgánico</span><h3>Que el cliente llegue solo</h3><p>Contenido que atrae, educa y genera confianza. La gente sigue la marca porque le aporta algo.</p><ul><li>Videos de fábrica, producto y equipo</li><li>Carruseles con fichas técnicas y medidas</li><li>Historias diarias de producto</li><li>Tienda online lista para aparecer en Google</li></ul></div>
+  <div class="hub"><span class="ar">→</span><div><b>WhatsApp</b>asesor de ventas</div><div><b>Tienda online</b>compra directa</div><span class="ar">←</span></div>
+  <div class="iob out"><span class="tg">Outbound · pautado</span><h3>Salir a buscar al cliente</h3><p>Pauta que lleva la marca a quien todavía no la conoce y le recuerda a quien ya la vio.</p><ul><li>Anuncios por ciudad, edad e intereses</li><li>Remarketing a quien vio un video o visitó la tienda</li><li>Catálogo de productos conectado a Meta</li><li>Historias pautadas de salas y ofertas</li></ul></div>
+ </div>
+ <div class="pauta" id="pauta">
+  <div><span class="k">Fase 3 · Pauta</span><h3>Cada peso con un objetivo</h3></div>
+  <ul><li>Campañas en Meta hacia WhatsApp y la tienda online, incluidas en los tres planes.</li><li>Se pauta lo que mejor funciona en orgánico: salas, combos y novedades.</li><li>Informe mensual con costo por conversación y ventas atribuidas.</li><li>Presupuesto de pauta aparte, recomendado desde $15.000 diarios.</li></ul>
+ </div>
+
+ <h3 class="sh">Pilares de contenido</h3>
+ <div class="pil"><span><b>Fábrica</b> · proceso y manos</span><span><b>Producto</b> · ambientes reales</span><span><b>Tienda</b> · recorridos y novedades</span><span><b>Inspiración</b> · decorar y medir</span><span><b>Confianza</b> · clientes y entregas</span></div>
+ <h3 class="sh" style="margin-top:34px">Los primeros 3 meses: objetivo de la estrategia</h3>
+ <p class="lead" style="margin-top:6px">Cada mes tiene una meta clara. La parrilla de contenido se organiza al arrancar, a partir de estos objetivos.</p>
+ <div class="ob">
+  <div><span class="n">Mes 1</span><h3>Darse a conocer</h3><p class="g"><b>Objetivo:</b> lanzar la marca y construir las redes desde cero, para que la gente sepa quiénes son y qué fabrican.</p><h4>En qué nos enfocamos</h4><ul><li>Marca visible y coherente en todos los canales</li><li>Mostrar la fábrica y el catálogo base</li><li>Primeras campañas de alcance en la región</li></ul><h4>Cómo lo medimos</h4><ul><li>Alcance y seguidores nuevos</li><li>Primeras conversaciones por WhatsApp</li></ul></div>
+  <div><span class="n">Mes 2</span><h3>Generar confianza</h3><p class="g"><b>Objetivo:</b> que quien ya conoce la marca confíe en ella, vea el catálogo y visite la tienda online o física.</p><h4>En qué nos enfocamos</h4><ul><li>Producto en ambientes reales y fichas técnicas</li><li>Clientes, entregas y garantía de fábrica</li><li>Remarketing hacia la tienda online y WhatsApp</li></ul><h4>Cómo lo medimos</h4><ul><li>Visitas a la tienda online</li><li>Mensajes y costo por conversación</li></ul></div>
+  <div><span class="n">Mes 3</span><h3>Convertir y posicionar</h3><p class="g"><b>Objetivo:</b> convertir la comunidad en clientes y posicionar la marca como la fábrica de referencia, con la base lista para seguir creciendo.</p><h4>En qué nos enfocamos</h4><ul><li>Catálogo de productos conectado a Meta</li><li>Combos, línea estrella y promoción de cierre</li><li>Seguimiento a cotizaciones con los asesores</li></ul><h4>Cómo lo medimos</h4><ul><li>Cotizaciones y ventas atribuidas</li><li>Informe trimestral y plan de los siguientes meses</li></ul></div>
+ </div>
+</div></section>
+
+<section id="web"><div class="wrap wg">
+ <div class="wl">
+  <span class="k">Plus · Tienda online - Sitio web de marca</span>
+  <h2 class="t">Un plus que posiciona la marca y vende todos los días</h2>
+  <p class="lead">No es una fase obligatoria: es la vitrina que trabaja mientras las redes atraen. Posiciona la marca en Google y permite comprar desde cualquier ciudad. Preparamos una vista previa con un nombre temporal y la idea de la nube azul. La tienda real lleva su marca, todos sus productos cargados y el botón de WhatsApp en cada página.</p>
+  <ul><li>Catálogo con filtros por categoría</li><li>Ficha de producto con medidas, colores y cotización</li><li>Tiendas, fábrica y envíos a toda Colombia</li><li>Inversión: $800.000 a $1.200.000, según el número de productos</li></ul>
+  <a class="cta" href="demo/">Abrir la vista previa</a>
+ </div>
+ <a class="browser" href="demo/" style="text-decoration:none;display:block">
+  <div class="bar"><i></i><i></i><i></i><span>sumarca.com.co</span></div>
+  <div class="prev"><h4>Muebles hechos en nuestra fábrica</h4><p style="margin:8px 0 0;color:#5a6a92">Salas · Sofá camas · Comedores · Camas</p><div class="row"><div></div><div></div><div></div></div></div>
+ </a>
+</div></section>
+
+<section id="planes"><div class="wrap">
+ <span class="k">Planes</span>
+ <h2 class="t">Elija cómo crecer: los tres planes incluyen la creación de las redes</h2>
+ <p class="lead">Toque un plan para verlo en la calculadora. Permanencia mínima de 3 meses.</p>
+ <div class="pg" id="plans"></div>
+ <div class="calc">
+  <div class="cbox">
+   <h3>Arme su inversión</h3>
+   <div class="pick" id="pick" role="radiogroup" aria-label="Plan"></div>
+   <div id="opts"></div>
+   <div class="brk" id="brk"></div>
+   <div style="margin-top:14px">Total de los primeros 3 meses</div>
+   <div class="tot" id="tot"></div>
+   <div class="sv2" id="sv"></div>
+   <div class="sm">Valores en pesos colombianos, válidos por 30 días. No incluye impresión, fabricación de avisos, presupuesto de pauta en Meta (recomendado desde $15.000 diarios) ni pago a creadores.</div>
+  </div>
+  <div class="pk">
+   <span style="font-weight:700">Paquete Lanzamiento</span>
+   <h3>Branding + 3 meses con descuento</h3>
+   <p>Si incluye el Branding e identidad corporativa + Logo, los 3 primeros meses quedan con descuento según el plan.</p>
+   <div id="pkl"></div>
+  </div>
+ </div>
+</div></section>
+
+
+<section id="medellin" class="stripes"><div class="wrap">
+ <span class="k">Fase 4 · Por definir</span>
+ <h2 class="t">Producción de lanzamiento · Tienda Medellín</h2>
+ <p class="lead">Cuando el local esté listo, viajamos a grabarlo y lanzarlo con video. El alcance, los días y la fecha se definen juntos.</p>
+ <div class="mg">
+  <div class="shot">
+   <div><h3>Tour del local</h3><p>Recorrido como si fuera una casa, ambiente por ambiente.</p></div>
+   <div><h3>Producto en escena</h3><p>Salas, comedores y camas con luz y detalle.</p></div>
+   <div><h3>El equipo</h3><p>Asesores presentando la tienda y resolviendo dudas.</p></div>
+   <div><h3>Clientes</h3><p>Testimonios y entregas, si hay disponibilidad.</p></div>
+  </div>
+  <div class="via">
+   <h3>Cómo funcionaría</h3>
+   <ul>
+    <li>Preproducción: guion de tomas y lista de ambientes.</li>
+    <li>Días de grabación en el local, según lo acordado.</li>
+    <li>Entrega: videos editados para redes y pauta, más banco de fotos.</li>
+    <li>Inversión: a convenir según días y videos.</li>
+    <li>Viáticos (tiquetes, hotel, alimentación y transporte) por cuenta de la marca.</li>
+   </ul>
+  </div>
+ </div>
+ <span class="tbdb">Se cotiza cuando haya fecha de apertura</span>
+</div></section>
+
+</main>
+<footer><div class="wrap"><span><img src="img/touge_mark.png" alt="" style="height:18px;vertical-align:-3px"> Touge.Lab · propuesta preparada en diciembre de 2026</span><span>Branding y tienda online: 50 % al iniciar y 50 % al entregar · Planes: pago mes anticipado</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const fmt=n=>'$'+n.toLocaleString('es-CO');
+// mercado
+const B=[
+ ['Grandes','Cadenas nacionales con muchas tiendas.',[
+  ['Jamar','Más de 22 tiendas','Showrooms armados como casas reales y crédito propio que mueve gran parte de sus ventas.','Montar el local de Medellín como una casa y grabarlo así.','mueblesjamar','587 mil','jamar'],
+  ['Tugó','20 tiendas, incluida Medellín','Renueva buena parte de sus líneas cada mes y vende con cuota fácil.','Contar todo el tiempo "lo nuevo que llegó".','mueblestugo','352 mil','tugo']]],
+ ['Medianas','Marcas con varias tiendas y fuerte venta en línea.',[
+  ['Fiotti','Más de 30 años · 10 tiendas','Vende también en su tienda online y en grandes plataformas como Falabella.','La tienda online como segunda vitrina para todo el país.','muebles_fiotti','32,8 mil','fiotti'],
+  ['Virtual Muebles','Nació digital','Pasó de unos $300 millones a más de $2.600 millones en ventas al mes, con catálogo amplio y combos.','Combos de sala y comedor y catálogo completo en línea.','virtualmuebles.co','160 mil','vm']]],
+ ['Pequeñas','Talleres y fábricas que crecieron con redes.',[
+  ['La Carpintería','Medellín','Mostró a las personas detrás del proceso y solo con redes generó más de $1.000 millones en ventas.','Mostrar la fábrica y su gente: es su mayor diferencial.','lacarpinteria.co','277 mil','lc']]]
+];
+const av=b=>b[6]==='lc'?'<span class="ini">LC</span>':`<img src="img/ref_${b[6]}_logo.png" alt="">`;
+$('bench').innerHTML=B.map(c=>`<div class="mcol"><h3 class="sz">${c[0]}</h3><p class="sd">${c[1]}</p>${c[2].map(b=>`<div class="bm"><a class="rf" href="https://www.instagram.com/${b[4]}/"><span class="rh">${av(b)}<span><b>@${b[4]}</b><small>${b[5]} seguidores</small></span><em>Instagram</em></span><img class="g" src="img/ref_${b[6]}.jpg" alt="Publicaciones recientes de ${b[0]} en Instagram" loading="lazy"></a><h4>${b[0]}</h4><span class="wh">${b[1]}</span><p>${b[2]}</p><div class="tk">Para ustedes: ${b[3]}</div></div>`).join('')}</div>`).join('');
+// planes
+const BR=800000,WEB=800000,DS=[.10,.15,.20];
+const r1k=n=>Math.round(n/1000)*1000;
+const PL=[
+ {n:'Básico',fo:'Mostrar el catálogo',p:1322500,it:[['5 videos al mes',1],['4 a 5 carruseles de fichas técnicas',1],['15 historias de fichas técnicas',1],['Creación de Instagram, Facebook, TikTok y WhatsApp Business',1],['Manejo de pauta: 1 campaña al mes',1],['Informe mensual de resultados',1],['Reunión mensual y feedback',1],['Soporte por WhatsApp',1]]},
+ {n:'Crecimiento',fo:'Enganchar y mostrar catálogo',p:2012500,r:1,it:[['7 videos de enganche al mes',1],['5 carruseles de fichas técnicas',1],['20 historias de fichas + 8 de productos individuales',1],['Creación de perfiles',1],['Manejo de pauta: campañas + historias pautadas',1],['Informe mensual con resultados de pauta',1],['Reunión mensual y feedback',1],['Soporte por WhatsApp',1]]},
+ {n:'Premium',fo:'Marca fuerte y ventas constantes',p:3162500,it:[['10 videos al mes',1],['10 publicaciones',1],['30 historias',1],['Creación de perfiles',1],['Manejo de pauta continua + catálogo de productos en Meta',1],['Coordinación de 1 creador de contenido al mes',1],['Informe completo de resultados',1],['Reunión mensual, feedback y ajuste de estrategia',1],['Soporte prioritario por WhatsApp',1]]}
+];
+let sel=1;const ex={marca:true,web:false};
+const pack=i=>{const b=PL[i].p*3+BR;return {b,t:r1k(b*(1-DS[i]))}};
+function plans(){
+ $('plans').innerHTML=PL.map((p,i)=>`<button class="pc ${i===sel?'on':''}" data-i="${i}">${p.r?'<span class="rec">Recomendado</span>':''}<h3>${p.n}</h3><span class="fo">${p.fo}</span><div class="pr">${fmt(p.p)} <small>al mes</small></div><ul>${p.it.map(t=>`<li class="${t[1]?'':'no'}">${t[0]}</li>`).join('')}</ul></button>`).join('');
+ $('pick').innerHTML=PL.map((p,i)=>`<button role="radio" aria-checked="${i===sel}" class="${i===sel?'on':''}" data-i="${i}"><b>${p.n}</b><span>${fmt(p.p)}/mes</span></button>`).join('');
+ $('opts').innerHTML=`<div class="opt"><span>Plan ${PL[sel].n} × 3 meses</span><span class="v">${fmt(PL[sel].p*3)}</span></div>
+ <div class="opt"><label><input type="checkbox" id="oM" ${ex.marca?'checked':''}> Branding e identidad corporativa + Logo</label><span class="v">${fmt(BR)}</span></div>
+ <div class="opt"><span>Producción Tienda Medellín</span><span class="v">Por definir</span></div>
+ <div class="opt"><label><input type="checkbox" id="oW" ${ex.web?'checked':''}> Plus · Tienda online - Sitio web de marca (desde)</label><span class="v">${fmt(WEB)}</span></div>`;
+ $('oM').onchange=e=>{ex.marca=e.target.checked;plans()};$('oW').onchange=e=>{ex.web=e.target.checked;plans()};
+ const base=PL[sel].p*3+(ex.marca?BR:0);let t=base,s='',bk='';
+ if(ex.marca){const k=pack(sel);t=k.t;s=`Descuento del Paquete Lanzamiento (${DS[sel]*100} %): ahorra ${fmt(k.b-k.t)}`;bk=`<span>Subtotal ${fmt(k.b)}</span><span>− ${DS[sel]*100} %</span>`}
+ if(ex.web)t+=WEB;
+ $('brk').innerHTML=bk;$('tot').textContent=fmt(t);$('sv').textContent=s;
+ $('pkl').innerHTML=PL.map((p,i)=>{const k=pack(i);return `<button class="pkr ${i===sel?'on':''}" data-i="${i}"><span class="pn">${p.n}<em>−${DS[i]*100} %</em></span><span class="pv"><s>${fmt(k.b)}</s><b>${fmt(k.t)}</b></span></button>`}).join('');
+}
+$('plans').addEventListener('click',e=>{const b=e.target.closest('.pc');if(b){sel=+b.dataset.i;plans()}});
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){sel=+b.dataset.i;plans()}});
+$('pkl').addEventListener('click',e=>{const b=e.target.closest('.pkr');if(b){sel=+b.dataset.i;ex.marca=true;plans()}});
+plans();
+// vistas
+const PROP=['propuesta','mercado','marca','mensajes','contenido','pauta','web','planes','medellin'];
+const L=[...document.querySelectorAll('#links a,#sublinks a')];
+function route(){const h=location.hash.slice(1);const p=PROP.includes(h);$('home').hidden=p;$('prop').hidden=!p;
+ const el=h?document.getElementById(h):null; if(el){requestAnimationFrame(()=>el.scrollIntoView())} else window.scrollTo(0,0);}
+addEventListener('hashchange',route);route();
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id||(a.classList.contains('pbtn')&&PROP.includes(e.target.id))))}})},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('section[id],header[id]').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>

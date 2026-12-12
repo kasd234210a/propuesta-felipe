@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo sitio web · Mueblería</title>
+<meta name="claude:search" content="Vista previa de un sitio web para una fábrica de muebles: salas, sofás, sofá camas, comedores, camas y sillas con catálogo, filtros, ficha de producto y botón de WhatsApp. Diseño en azul cielo con ilustraciones de muebles, como una tienda en línea de muebles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sky:#eaf2ff;--blue:#1f5fe0;--deep:#0d2a6b;--sand:#f3d9a4;--ink:#12204a;--mut:#5a6a92;--card:#fff;--line:#d6e2fb}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3{line-height:1.08;margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+button{font:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.demo{background:var(--deep);color:#fff;font-size:13px;text-align:center;padding:7px 12px}
+header{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;color:var(--deep);text-decoration:none}
+.logo small{display:block;font-size:11px;font-weight:700;color:var(--mut);letter-spacing:.02em}
+nav.m{display:flex;gap:18px;margin-left:auto;font-weight:700;font-size:15px}
+nav.m a{text-decoration:none;color:var(--ink)}nav.m a:hover{color:var(--blue)}
+.wa{background:#1fa855;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:800;text-decoration:none;white-space:nowrap}
+@media(max-width:860px){nav.m{display:none}.hd{justify-content:space-between}}
+</style>
+<div class="demo">Vista previa de diseño · propuesta de Touge Lab · nombre, precios y productos de ejemplo</div>
+<header><div class="wrap hd">
+ <a class="logo" href="#inicio"><svg width="46" height="34" viewBox="0 0 46 34"><path d="M12 32h24a10 10 0 0 0 1-20A13 13 0 0 0 12 9 11.5 11.5 0 0 0 12 32z" fill="#1f5fe0"/><path d="M14 32h22a8 8 0 0 0 1-16" fill="none" stroke="#7fb0ff" stroke-width="3" stroke-linecap="round"/></svg><span>Tu Marca<small>Muebles de fábrica</small></span></a>
+ <nav class="m"><a href="#catalogo">Catálogo</a><a href="#fabrica">Fábrica</a><a href="#tiendas">Tiendas</a><a href="#envios">Envíos</a></nav>
+ <a class="wa" href="#contacto">WhatsApp</a>
+</div></header>
+
+<style>
+.hero{background:linear-gradient(180deg,var(--sky),#fff);overflow:hidden}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;padding:56px 0 40px}
+.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:900;color:var(--deep)}
+.hero p{font-size:18px;color:var(--mut);max-width:34em;margin:16px 0 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.b1,.b2{border-radius:999px;padding:14px 22px;font-weight:800;text-decoration:none;min-height:48px;display:inline-flex;align-items:center}
+.b1{background:var(--blue);color:#fff}.b2{background:#fff;color:var(--deep);border:2px solid var(--line)}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;font-weight:800;color:var(--deep)}
+.trust span{font-size:14px}.trust b{display:block;font-size:24px;color:var(--blue)}
+.room{width:100%;height:auto;display:block}
+@media(max-width:860px){.hg{grid-template-columns:1fr;padding-top:32px}}
+</style>
+<section class="hero" id="inicio"><div class="wrap hg">
+ <div>
+  <h1>Muebles hechos en nuestra fábrica, para cada rincón de tu casa</h1>
+  <p>Salas, sofá camas, comedores y camas con la calidad de fábrica y envío a toda Colombia. Visítanos en Medellín o compra por WhatsApp.</p>
+  <div class="btns"><a class="b1" href="#catalogo">Ver catálogo</a><a class="b2" href="#tiendas">Visitar tienda</a></div>
+  <div class="trust"><span><b>Fábrica</b>propia</span><span><b>Toda</b>Colombia</span><span><b>Garantía</b>de fábrica</span></div>
+ </div>
+ <svg class="room" viewBox="0 0 640 440" aria-label="Sala ilustrada con sofá azul, lámpara y planta">
+  <rect x="0" y="0" width="640" height="440" rx="28" fill="#dbe8ff"/>
+  <path d="M60 70h170a40 40 0 0 1 0 0" fill="none"/>
+  <g fill="#fff" opacity=".9"><path d="M80 96h90a26 26 0 0 0 2-52 34 34 0 0 0-64-6 26 26 0 0 0-28 58z"/><path d="M430 70h70a20 20 0 0 0 1-40 26 26 0 0 0-50-4 20 20 0 0 0-21 44z"/></g>
+  <rect x="0" y="330" width="640" height="110" fill="#c9dafc"/>
+  <rect x="360" y="110" width="150" height="110" rx="10" fill="#fff"/><rect x="372" y="122" width="126" height="86" rx="6" fill="#f3d9a4"/><circle cx="440" cy="160" r="22" fill="#1f5fe0" opacity=".8"/>
+  <g transform="translate(92 196)"><rect x="0" y="40" width="360" height="96" rx="26" fill="#1f5fe0"/><rect x="20" y="0" width="320" height="80" rx="24" fill="#2f6ff0"/><rect x="34" y="62" width="140" height="44" rx="16" fill="#4d86f7"/><rect x="186" y="62" width="140" height="44" rx="16" fill="#4d86f7"/><rect x="-18" y="40" width="44" height="96" rx="20" fill="#1a4fc0"/><rect x="334" y="40" width="44" height="96" rx="20" fill="#1a4fc0"/><rect x="20" y="136" width="10" height="20" rx="3" fill="#0d2a6b"/><rect x="330" y="136" width="10" height="20" rx="3" fill="#0d2a6b"/><rect x="60" y="20" width="60" height="44" rx="12" fill="#f3d9a4"/></g>
+  <g transform="translate(520 170)"><rect x="18" y="0" width="6" height="190" fill="#0d2a6b"/><path d="M-6 0h54l-12-40H6z" fill="#f3d9a4"/><rect x="0" y="186" width="42" height="8" rx="4" fill="#0d2a6b"/></g>
+  <g transform="translate(40 250)"><rect x="6" y="40" width="36" height="46" rx="6" fill="#0d2a6b"/><path d="M24 44C0 30 2 4 10 0c10 12 14 26 14 44zm0 0c18-16 30-20 34-18-4 14-16 22-34 18z" fill="#2c9b6a"/></g>
+  <rect x="200" y="368" width="240" height="14" rx="7" fill="#0d2a6b" opacity=".15"/>
+ </svg>
+</div></section>
+
+<style>
+#catalogo{padding:56px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.sh h2{font-size:clamp(28px,3.6vw,40px);font-weight:900;color:var(--deep)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:800;color:var(--deep);min-height:44px}
+.chips button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px #1f5fe022}
+.card .ph{background:var(--sky);aspect-ratio:4/3;display:grid;place-items:center}
+.card .ph svg{width:82%;height:auto}
+.card .in{padding:14px 16px 18px}
+.card h3{font-size:18px;font-weight:800}.card .c{font-size:13px;color:var(--mut);font-weight:700}
+.card .p{font-weight:900;color:var(--blue);font-size:18px;margin-top:6px}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+</style>
+<section id="catalogo"><div class="wrap">
+ <div class="sh"><h2>Catálogo</h2><div class="chips" id="chips"></div></div>
+ <div class="grid" id="grid"></div>
+ <p class="note">Productos, medidas y precios de ejemplo. En el sitio real se cargan todos los productos del catálogo con sus fotos.</p>
+</div></section>
+
+<style>
+.dlg{position:fixed;inset:0;background:#0d2a6b99;display:none;place-items:center;padding:16px;z-index:20}
+.dlg.on{display:grid}
+.box{background:#fff;border-radius:26px;max-width:860px;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;max-height:92vh;overflow-y:auto}
+.box .ph{background:var(--sky);display:grid;place-items:center;padding:24px}
+.box .tx{padding:26px}
+.box h3{font-size:28px;font-weight:900;color:var(--deep)}
+.sw{display:flex;gap:10px;margin:12px 0}.sw button{width:36px;height:36px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.sw button.on{box-shadow:0 0 0 3px var(--deep)}
+.spec{list-style:none;padding:0;margin:14px 0;display:grid;gap:6px;font-size:15px}.spec li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0}
+.x{float:right;border:0;background:var(--sky);border-radius:50%;width:44px;height:44px;font-size:20px;color:var(--deep)}
+@media(max-width:700px){.box{grid-template-columns:1fr}}
+</style>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true"><div class="box"><div class="ph" id="dph"></div><div class="tx"><button class="x" id="dx" aria-label="Cerrar">×</button><span class="c" id="dc"></span><h3 id="dt"></h3><div class="sw" id="dsw"></div><ul class="spec" id="dsp"></ul><div class="p" id="dp" style="font-weight:900;color:var(--blue);font-size:24px"></div><p style="color:var(--mut);font-size:14px">Fabricado en nuestra planta · garantía de fábrica · envío a toda Colombia</p><a class="wa" href="#contacto" id="dwa">Cotizar por WhatsApp</a></div></div></div>
+
+<style>
+.band{background:var(--deep);color:#fff;padding:64px 0}
+.fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.st{background:#ffffff12;border-radius:20px;padding:20px}
+.st b{display:block;font-size:40px;color:var(--sand);font-weight:900}
+.band h2{font-size:clamp(28px,3.6vw,42px);font-weight:900}.band p{color:#c8d6ff;max-width:40em}
+@media(max-width:860px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="fabrica"><div class="wrap">
+ <h2>De nuestra fábrica a tu casa</h2>
+ <p>Cada mueble se corta, se arma y se tapiza en nuestra planta. Sin intermediarios: mejor precio, materiales que conocemos y un equipo que responde por su trabajo.</p>
+ <div class="fg">
+  <div class="st"><b>1</b>Diseñamos y cortamos la estructura</div>
+  <div class="st"><b>2</b>Armamos con madera seleccionada</div>
+  <div class="st"><b>3</b>Tapizamos con telas de alto tráfico</div>
+  <div class="st"><b>4</b>Revisamos y despachamos a todo el país</div>
+ </div>
+</div></section>
+
+<style>
+#tiendas,#envios{padding:60px 0}
+.tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.tienda{border:1px solid var(--line);border-radius:24px;padding:24px;background:var(--sky)}
+.tienda h3{font-size:24px;font-weight:900;color:var(--deep)}
+.tienda .tag{display:inline-block;background:var(--blue);color:#fff;border-radius:999px;font-size:13px;font-weight:800;padding:3px 10px;margin-bottom:10px}
+.map{height:160px;border-radius:16px;margin-top:14px;background:repeating-linear-gradient(45deg,#cfe0ff 0 14px,#dbe8ff 14px 28px);display:grid;place-items:center;color:var(--deep);font-weight:800}
+.env{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.env div{border:2px solid var(--line);border-radius:22px;padding:20px}.env b{display:block;font-size:20px;color:var(--deep)}
+@media(max-width:760px){.tg,.env{grid-template-columns:1fr}}
+</style>
+<section id="tiendas"><div class="wrap">
+ <div class="sh"><h2 style="font-size:clamp(28px,3.6vw,40px);font-weight:900;color:var(--deep)">Nuestras tiendas</h2></div>
+ <div class="tg">
+  <div class="tienda"><span class="tag">Nuevo</span><h3>Medellín</h3><p>Showroom con ambientes armados: siéntate, prueba y elige tu tela.</p><div class="map">Mapa de Google aquí</div></div>
+  <div class="tienda"><span class="tag">Fábrica</span><h3>Sede principal</h3><p>Visita la fábrica y conoce cómo hacemos cada mueble.</p><div class="map">Mapa de Google aquí</div></div>
+ </div>
+</div></section>
+<section id="envios" style="padding-top:0"><div class="wrap">
+ <h2 style="font-size:clamp(28px,3.6vw,40px);font-weight:900;color:var(--deep)">Compra fácil desde cualquier ciudad</h2>
+ <div class="env"><div><b>1. Elige</b>Mira el catálogo y escoge medidas y color.</div><div><b>2. Cotiza</b>Escríbenos por WhatsApp y te asesoramos.</div><div><b>3. Recíbelo</b>Despachamos a toda Colombia con seguimiento.</div></div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#c8d6ff;padding:40px 0 90px}
+.fw{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#fff}
+.float{position:fixed;right:18px;bottom:18px;z-index:10;background:#1fa855;color:#fff;border-radius:999px;padding:14px 20px;font-weight:900;text-decoration:none;box-shadow:0 10px 24px #0004}
+</style>
+<footer id="contacto"><div class="wrap fw">
+ <div><b>Tu Marca · Muebles de fábrica</b><br>Salas · Sofás · Sofá camas · Comedores · Camas · Sillas</div>
+ <div><b>Contacto</b><br>WhatsApp: número de la marca<br>Instagram · Facebook · TikTok</div>
+ <div><b>Diseño y desarrollo</b><br>Touge Lab</div>
+</div></footer>
+<a class="float" href="#contacto">Escríbenos por WhatsApp</a>
+
+<script>
+{
+const C={azul:'#2f6ff0',gris:'#9aa6bd',arena:'#d9b98a',verde:'#3f8f6b',terracota:'#c8643f'};
+const dk=c=>c+'';
+const svg={
+ sofa:(c)=>`<svg viewBox="0 0 220 130"><rect x="22" y="14" width="176" height="62" rx="18" fill="${c}"/><rect x="10" y="50" width="200" height="56" rx="18" fill="${c}" opacity=".85"/><rect x="34" y="62" width="74" height="30" rx="10" fill="#fff" opacity=".25"/><rect x="112" y="62" width="74" height="30" rx="10" fill="#fff" opacity=".25"/><rect x="0" y="44" width="30" height="62" rx="12" fill="${c}"/><rect x="190" y="44" width="30" height="62" rx="12" fill="${c}"/><rect x="18" y="106" width="8" height="16" rx="2" fill="#0d2a6b"/><rect x="194" y="106" width="8" height="16" rx="2" fill="#0d2a6b"/></svg>`,
+ lsala:(c)=>`<svg viewBox="0 0 220 130"><rect x="14" y="20" width="190" height="50" rx="16" fill="${c}"/><rect x="6" y="54" width="140" height="50" rx="16" fill="${c}" opacity=".85"/><rect x="132" y="54" width="82" height="66" rx="16" fill="${c}" opacity=".9"/><rect x="22" y="64" width="54" height="26" rx="9" fill="#fff" opacity=".25"/><rect x="80" y="64" width="54" height="26" rx="9" fill="#fff" opacity=".25"/><rect x="142" y="64" width="62" height="40" rx="10" fill="#fff" opacity=".25"/></svg>`,
+ sofacama:(c)=>`<svg viewBox="0 0 220 130"><rect x="20" y="20" width="180" height="40" rx="14" fill="${c}"/><rect x="8" y="58" width="204" height="40" rx="12" fill="${c}" opacity=".85"/><rect x="18" y="64" width="184" height="12" rx="6" fill="#fff" opacity=".7"/><rect x="40" y="40" width="44" height="22" rx="8" fill="#fff" opacity=".8"/><rect x="18" y="98" width="8" height="16" rx="2" fill="#0d2a6b"/><rect x="194" y="98" width="8" height="16" rx="2" fill="#0d2a6b"/></svg>`,
+ comedor:(c)=>`<svg viewBox="0 0 220 130"><rect x="40" y="56" width="140" height="12" rx="4" fill="#8a5a33"/><rect x="52" y="68" width="8" height="50" fill="#6e4526"/><rect x="160" y="68" width="8" height="50" fill="#6e4526"/>${[18,176].map(x=>`<rect x="${x}" y="30" width="26" height="40" rx="8" fill="${c}"/><rect x="${x-2}" y="66" width="30" height="12" rx="5" fill="${c}" opacity=".85"/><rect x="${x+2}" y="78" width="5" height="40" fill="#0d2a6b"/><rect x="${x+19}" y="78" width="5" height="40" fill="#0d2a6b"/>`).join('')}<circle cx="110" cy="48" r="8" fill="#2c9b6a"/></svg>`,
+ cama:(c)=>`<svg viewBox="0 0 220 130"><rect x="20" y="14" width="180" height="56" rx="14" fill="${c}"/><rect x="14" y="62" width="192" height="40" rx="10" fill="#fff"/><rect x="14" y="74" width="192" height="28" rx="10" fill="${c}" opacity=".55"/><rect x="34" y="44" width="62" height="24" rx="10" fill="#fff" opacity=".9"/><rect x="124" y="44" width="62" height="24" rx="10" fill="#fff" opacity=".9"/><rect x="20" y="102" width="8" height="16" fill="#0d2a6b"/><rect x="192" y="102" width="8" height="16" fill="#0d2a6b"/></svg>`,
+ sillon:(c)=>`<svg viewBox="0 0 220 130"><rect x="64" y="10" width="92" height="66" rx="22" fill="${c}"/><rect x="52" y="58" width="116" height="44" rx="16" fill="${c}" opacity=".85"/><rect x="40" y="50" width="28" height="52" rx="12" fill="${c}"/><rect x="152" y="50" width="28" height="52" rx="12" fill="${c}"/><rect x="72" y="66" width="76" height="22" rx="8" fill="#fff" opacity=".25"/><rect x="54" y="102" width="7" height="18" fill="#0d2a6b"/><rect x="159" y="102" width="7" height="18" fill="#0d2a6b"/></svg>`,
+ silla:(c)=>`<svg viewBox="0 0 220 130"><rect x="86" y="8" width="48" height="62" rx="12" fill="${c}"/><rect x="78" y="66" width="64" height="18" rx="7" fill="${c}" opacity=".85"/><rect x="84" y="84" width="6" height="40" fill="#0d2a6b"/><rect x="130" y="84" width="6" height="40" fill="#0d2a6b"/></svg>`
+};
+const P=[
+ {n:'Sala Nube 3 puestos',c:'Salas',f:'sofa',col:['azul','gris','arena'],m:'210 × 90 × 85 cm',t:'Tela antifluidos',p:'Desde $1.890.000'},
+ {n:'Sala en L Cúmulo',c:'Salas',f:'lsala',col:['gris','azul','terracota'],m:'260 × 170 × 85 cm',t:'Lino de alto tráfico',p:'Desde $2.790.000'},
+ {n:'Sofá cama Brisa',c:'Sofá camas',f:'sofacama',col:['arena','azul','gris'],m:'190 × 90 · cama 190 × 130 cm',t:'Microfibra',p:'Desde $1.450.000'},
+ {n:'Comedor Cielo 6 puestos',c:'Comedores',f:'comedor',col:['azul','arena','verde'],m:'180 × 90 cm',t:'Madera y tela',p:'Desde $2.100.000'},
+ {n:'Cama Altura doble',c:'Camas',f:'cama',col:['gris','azul','arena'],m:'140 × 190 cm',t:'Espaldar tapizado',p:'Desde $1.350.000'},
+ {n:'Sillón Nimbo',c:'Sillas y sillones',f:'sillon',col:['terracota','azul','verde'],m:'85 × 80 × 90 cm',t:'Pana',p:'Desde $690.000'},
+ {n:'Silla Estrato',c:'Sillas y sillones',f:'silla',col:['azul','gris','arena'],m:'45 × 50 × 92 cm',t:'Tela antifluidos',p:'Desde $290.000'},
+ {n:'Sofá Horizonte 2 puestos',c:'Salas',f:'sofa',col:['verde','gris','azul'],m:'160 × 85 × 85 cm',t:'Pana',p:'Desde $1.390.000'}
+];
+const cats=['Todos',...new Set(P.map(p=>p.c))];
+let cur='Todos';
+const chips=document.getElementById('chips'),grid=document.getElementById('grid');
+function draw(){
+ chips.innerHTML=cats.map(c=>`<button class="${c===cur?'on':''}" data-c="${c}">${c}</button>`).join('');
+ grid.innerHTML=P.map((p,i)=>({p,i})).filter(o=>cur==='Todos'||o.p.c===cur).map(({p,i})=>`<article class="card" data-i="${i}" tabindex="0"><div class="ph">${svg[p.f](C[p.col[0]])}</div><div class="in"><span class="c">${p.c}</span><h3>${p.n}</h3><div class="p">${p.p}</div></div></article>`).join('');
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;draw()});
+const dlg=document.getElementById('dlg');
+function open(i){const p=P[i];let col=p.col[0];
+ const paint=()=>{document.getElementById('dph').innerHTML=svg[p.f](C[col]);document.getElementById('dsw').innerHTML=p.col.map(k=>`<button class="${k===col?'on':''}" style="background:${C[k]}" data-k="${k}" aria-label="Color ${k}"></button>`).join('')};
+ document.getElementById('dc').textContent=p.c;document.getElementById('dt').textContent=p.n;
+ document.getElementById('dsp').innerHTML=`<li><span>Medidas</span><b>${p.m}</b></li><li><span>Material</span><b>${p.t}</b></li><li><span>Entrega</span><b>8 a 15 días hábiles</b></li>`;
+ document.getElementById('dp').textContent=p.p;paint();
+ document.getElementById('dsw').onclick=e=>{const b=e.target.closest('button');if(b){col=b.dataset.k;paint()}};
+ dlg.classList.add('on');}
+grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(+c.dataset.i)});
+grid.addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest('.card');if(c)open(+c.dataset.i)}});
+document.getElementById('dx').onclick=()=>dlg.classList.remove('on');
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.classList.remove('on')});
+document.getElementById('dwa').onclick=()=>dlg.classList.remove('on');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')dlg.classList.remove('on')});
+draw();
+}
+</script>
+</body>
+</html>
